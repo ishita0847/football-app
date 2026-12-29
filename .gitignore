@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+
+# biometric data and models
+*.jpg
+*.jpeg
+*.png
+!mobile/**/res/**/*.png
+!mobile/ios/**/*.png
+*.heic
+*.npy
+*.onnx
+data/
+
+# python
+__pycache__/
+.venv/
+.pytest_cache/
