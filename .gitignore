@@ -21,3 +21,7 @@ data/
 __pycache__/
 .venv/
 .pytest_cache/
+
+# iOS signing
+*.p12
+*.mobileprovision
