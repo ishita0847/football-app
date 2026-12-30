@@ -6,16 +6,27 @@
 *.keystore
 key.properties
 
-# biometric data and models
+# biometric data, models, datasets, and archives
 *.jpg
 *.jpeg
 *.png
 !mobile/**/res/**/*.png
 !mobile/ios/**/*.png
 *.heic
+*.webp
+*.bmp
 *.npy
 *.onnx
+*.pkl
+*.bin
+*.tgz
+*.tar.gz
+*.zip
 data/
+datasets/lfw/
+datasets/sample/
+datasets/results/
+datasets/annotations/annotations/
 
 # python
 __pycache__/
